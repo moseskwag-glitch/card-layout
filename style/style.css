@@ -5,11 +5,14 @@
 }
 
 body {
+  margin: 0;
   background-color: #fff;
+  height: 100%;
   height: 100vh;
   display: grid;
   place-items: center;
-  padding: 20px;
+  padding: 0;
+  /* overflow: hidden; */
   /* place-items: center; */
 }
 .card-layout {
@@ -23,27 +26,43 @@ body {
 
   margin: 0 auto;
   box-shadow: 0 8px 10px black;
-  padding: 2rem 4rem;
+  padding: 20px;
   /* place-items: center; */
   gap: 10px;
 }
 
 /* /create card 1 */
 .card-create {
+  /* place-items: center; */
+  /* display: center;
+  justify-content: center;
+  text-align: center;
+  align-items: center; */
   grid-column: 1/2;
   grid-row: 1/3;
   background-color: #f9eee2;
-  padding: 1rem;
+  padding: 12px;
+  /* height: 220px; */
+  box-sizing: border-box;
 }
 .create-header {
   font-size: 20px;
-  padding: 5px;
-
+  padding: 2px;
+  /* place-items: center; */
   /* gap: 20px; */
 }
 
 .create-header span {
   color: #7f4bda;
+}
+
+.create {
+  background-color: #fdce6a;
+  border: none;
+  padding: 12px;
+  /* padding: 10px 10px 10px 10px; */
+  border-radius: 30px;
+  cursor: pointer;
 }
 
 /* /card social */
@@ -52,19 +71,14 @@ body {
   grid-column: 2/4;
   grid-row: 1/2;
   background-color: #7450d9;
-  padding: 1rem;
+  /* padding-bottom: 5px; */
+  /* margin-bottom: 10px; */
   border-radius: 3px;
   place-items: center;
 }
-.create {
-  background-color: #fdce6a;
-  border: none;
-  padding: 10px 10px 10px 10px;
-  border-radius: 30px;
-  cursor: pointer;
-}
+
 .social-header {
-  font-size: 35px;
+  font-size: 28px;
 }
 .social-header span {
   color: #e0bf75;
@@ -84,12 +98,13 @@ body {
   background-color: #ddd1fc;
   border-radius: 3px;
   padding: 12px;
+  /* height: 330px; */
 }
 
 .schedule-content {
   background-color: #ffffff;
   border-radius: 10px;
-  padding: 20px;
+  padding: 12px;
 }
 
 .days {
@@ -146,7 +161,7 @@ body {
   height: 40%;
 }
 .optic {
-  padding-top: 20px;
+  padding-top: 15px;
 }
 
 .hours {
@@ -175,7 +190,7 @@ body {
 }
 .chat-box {
   background-color: #fffffe;
-  padding: 20px;
+  padding: 12px;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
@@ -214,8 +229,8 @@ body {
   color: #7450d9;
   padding: 5px;
   border-radius: 50%;
-  width: 20px;
-  height: 30px;
+  width: 15px;
+  height: 15px;
   place-items: center;
 }
 .answer {
@@ -241,13 +256,13 @@ body {
   grid-column: 2/3;
   grid-row: 2/3;
   background-color: #ffffff;
-  padding: 20px;
+  padding: 15px;
   border-radius: 10px;
 }
 .icons {
   display: flex;
   justify-content: space-around;
-  padding-bottom: 10px;
+  padding-bottom: 8px;
 }
 .description-icon {
   font-size: 9px;
@@ -303,7 +318,7 @@ body {
 
 .p-faster {
   font-size: 13px;
-  padding-bottom: 20px;
+  padding-bottom: 15px;
 }
 .profile {
   display: flex;
@@ -338,20 +353,21 @@ body {
 
 .card-consistent h1 {
   font-size: 25px;
-  padding: 10px;
+  padding: 8px;
 }
 .calender-tab {
   background-color: #7f4bda;
   border-top-right-radius: 5px;
   border-top-left-radius: 5px;
-  padding: 10px;
+  padding: 8px;
   display: flex;
+  /* margin-bottom: 10px; */
   justify-content: space-between;
 }
 
 .date {
   background-color: hsl(0, 0%, 100%);
-  padding: 10px;
+  padding: 8px;
   display: flex;
   justify-content: center;
   gap: 5px;
@@ -373,36 +389,44 @@ body {
   border-radius: 50px;
 }
 .barone {
-  height: 35%;
+  height: 25%;
 }
 .bartwo {
-  height: 45%;
+  height: 35%;
 }
 .barthree {
-  height: 55%;
+  height: 45%;
 }
 
 .barfour {
-  height: 65%;
+  height: 55%;
 }
 
 .barfive {
-  height: 65%;
+  height: 55%;
 }
 
 .growth-section {
   background-color: #ffff;
   border-radius: 10px;
-  padding: 20px;
+  padding: 10px;
   /* padding-top: 30px; */
-  margin-top: 20px;
-  margin-bottom: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
   margin-left: 20px;
+}
+.growth-section p {
+  color: rgb(169, 169, 169);
+}
+
+.growth-section h2 {
+  font-size: 20px;
 }
 
 .card-followers h1 {
   place-content: center;
-  padding: 15px;
+  padding: 10px;
   font-size: 25px;
   font-weight: 500;
+  color: white;
 }
