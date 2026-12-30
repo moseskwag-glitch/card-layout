@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Google+Sans+Flex:opsz,wght@1..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+
 * {
   margin: 0;
   padding: 0;
@@ -5,6 +7,11 @@
 }
 
 body {
+  font-family: sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
   margin: 0;
   background-color: #fff;
   height: 100%;
@@ -18,12 +25,11 @@ body {
 .card-layout {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  /* grid-auto-rows: minmax(100px, auto); */
-  /* grid-template-rows: repeat(3, 1fr); */
+  grid-template-rows: 2fr 1fr 1fr;
   background-color: #f6f6f6;
   width: 100%;
   max-width: 850px;
-
+  height: 600px;
   margin: 0 auto;
   box-shadow: 0 8px 10px black;
   padding: 20px;
@@ -33,11 +39,6 @@ body {
 
 /* /create card 1 */
 .card-create {
-  /* place-items: center; */
-  /* display: center;
-  justify-content: center;
-  text-align: center;
-  align-items: center; */
   grid-column: 1/2;
   grid-row: 1/3;
   background-color: #f9eee2;
@@ -71,10 +72,15 @@ body {
   grid-column: 2/4;
   grid-row: 1/2;
   background-color: #7450d9;
-  /* padding-bottom: 5px; */
-  /* margin-bottom: 10px; */
   border-radius: 3px;
   place-items: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 15px;
+  background-color: #7651dc;
+  border-radius: 8px;
+  color: white;
 }
 
 .social-header {
@@ -97,7 +103,7 @@ body {
   grid-row: 1/3;
   background-color: #ddd1fc;
   border-radius: 3px;
-  padding: 12px;
+  padding: 8px;
   /* height: 330px; */
 }
 
@@ -121,7 +127,7 @@ body {
 }
 .card-schedule h3 {
   font-size: 18px;
-  margin-bottom: 15px;
+  /* margin-bottom: 1px; */
 }
 .schedule-content {
   background-color: #fff;
@@ -130,10 +136,10 @@ body {
 }
 .schedule-content h4 {
   font-size: 12px;
-  margin-bottom: 15px;
+  margin-bottom: 8px;
 }
 .chart {
-  height: 90px;
+  height: 40px;
   display: flex;
   align-items: end;
   justify-content: space-around;
@@ -161,7 +167,7 @@ body {
   height: 40%;
 }
 .optic {
-  padding-top: 15px;
+  padding-top: 8px;
 }
 
 .hours {
@@ -174,27 +180,27 @@ body {
   background-color: #d9f5e5;
   color: #23864d;
   text-align: center;
-  font-size: 10px;
+  font-size: clamp(8px 2.3vh 15px);
   padding: 5px;
   border-radius: 10px;
-  margin-bottom: 10px;
 }
 
 /* /card-write */
 .card-write {
+  /* margin-top: 20px; */
   background-color: #ffcd6a;
-  padding: 12px;
+  padding: 10px;
   border-radius: 3px;
   grid-column: 1/2;
   grid-row: 3/4;
 }
 .chat-box {
   background-color: #fffffe;
-  padding: 12px;
+  padding: 10px;
   border-radius: 10px;
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 8px;
 }
 .prof {
   width: 30px;
@@ -227,10 +233,8 @@ body {
 .ai-message span {
   background-color: #e9dafa;
   color: #7450d9;
-  padding: 5px;
   border-radius: 50%;
   width: 15px;
-  height: 15px;
   place-items: center;
 }
 .answer {
@@ -240,14 +244,14 @@ body {
 .cousor {
   background-color: #fdce6a;
   color: #7651dc;
-  font-size: 20px;
+  font-size: 15px;
   font-weight: bolder;
   width: 30px;
   border-radius: 50%;
   display: flex;
   justify-content: center;
   align-self: flex-end;
-  padding-bottom: 5px;
+  /* padding-bottom: 5px; */
 }
 
 /* Card- manage */
@@ -275,7 +279,6 @@ body {
 .instorgram span {
   color: #7651dc;
   background-color: #fdce6a;
-  /* filter: brightness(0) saturate(100%) invert(79%) sepia(77%) saturate(700%); */
   border-radius: 50%;
   width: 30px;
   align-items: center;
@@ -299,20 +302,20 @@ body {
 }
 
 .card-manage h1 {
-  font-size: 15px;
+  font-size: 12px;
   padding: 7px;
 }
 
 /* card-maintain */
 .card-maintain {
   background-color: #ffffff;
-  padding: 20px;
+  padding: 15px;
   grid-column: 2/3;
   grid-row: 3/4;
 }
 
 .card-maintain h1 {
-  font-size: 35px;
+  font-size: 25px;
   font-weight: 500;
 }
 
@@ -329,18 +332,25 @@ body {
   width: 40px;
   height: 40px;
   border-radius: 50%;
+  object-fit: cover;
   /* padding-right: 5px; */
 }
 .profile2 img {
   width: 40px;
   height: 40px;
   border-radius: 50%;
+  object-fit: cover;
   /* padding-left: 2px; */
 }
 .profile3 img {
   width: 40px;
   height: 40px;
   border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile > div:not(:first-child) {
+  margin-left: -10px;
 }
 
 /* card-consistent */
@@ -352,7 +362,7 @@ body {
 }
 
 .card-consistent h1 {
-  font-size: 25px;
+  font-size: 20px;
   padding: 8px;
 }
 .calender-tab {
@@ -366,17 +376,33 @@ body {
 }
 
 .date {
-  background-color: hsl(0, 0%, 100%);
-  padding: 8px;
-  display: flex;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
   gap: 5px;
+  padding: 8px;
+  background-color: white;
+  text-align: center;
+}
+.date span {
+  display: block;
+  font-size: 9px;
+}
+
+.date b {
+  display: block;
+  color: #7651dc;
+  font-size: 12px;
+  margin-top: 8px;
 }
 /* <!-------------card-follower--- >  */
 
 .card-followers {
   display: flex;
-  justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 12px;
   background-color: #7f4bda;
   grid-column: 3/5;
   grid-row: 3/4;
@@ -410,7 +436,6 @@ body {
   background-color: #ffff;
   border-radius: 10px;
   padding: 10px;
-  /* padding-top: 30px; */
   margin-top: 10px;
   margin-bottom: 10px;
   margin-left: 20px;
