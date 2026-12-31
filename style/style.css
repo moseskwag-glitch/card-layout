@@ -9,18 +9,13 @@
 body {
   font-family: sans-serif;
   font-optical-sizing: auto;
-  font-weight: weight;
   font-style: normal;
 
   margin: 0;
   background-color: #fff;
-  height: 100%;
-  height: 100vh;
+  min-height: 100vh;
   display: grid;
   place-items: center;
-  padding: 0;
-  /* overflow: hidden; */
-  /* place-items: center; */
 }
 .card-layout {
   display: grid;
@@ -29,11 +24,10 @@ body {
   background-color: #f6f6f6;
   width: 100%;
   max-width: 850px;
-  height: 600px;
+  min-height: 600px;
   margin: 0 auto;
   box-shadow: 0 8px 10px black;
   padding: 20px;
-  /* place-items: center; */
   gap: 10px;
 }
 
@@ -180,7 +174,7 @@ body {
   background-color: #d9f5e5;
   color: #23864d;
   text-align: center;
-  font-size: clamp(8px 2.3vh 15px);
+  font-size: clamp(8px, 2.3vh, 15px);
   padding: 5px;
   border-radius: 10px;
 }
@@ -454,4 +448,137 @@ body {
   font-size: 25px;
   font-weight: 500;
   color: white;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 375px) {
+  body {
+    /* display: block; */
+    height: auto;
+    padding: 10px;
+    margin: 0 auto;
+  }
+
+  .card-layout {
+    margin: 0 auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    width: 100%;
+    /* max-width: 100%; */
+    height: auto;
+    padding: 10px;
+    /* gap: 15px; */
+  }
+  .card-create {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    width: 100%;
+    min-height: 180px;
+  }
+  .card-social {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    width: 100%;
+    min-height: 220px;
+  }
+
+  .card-schedule {
+    grid-column: 1/2;
+    grid-row: 3/4;
+    width: 100%;
+    min-height: 220px;
+  }
+  .card-write {
+    grid-column: 1/2;
+    grid-row: 4/5;
+    width: 100%;
+    min-height: 180px;
+  }
+  .card-manage {
+    grid-column: 1/2;
+    grid-row: 5/6;
+    width: 100%;
+    min-height: 180px;
+  }
+  .card-maintain {
+    grid-column: 1/2;
+    grid-row: 6/7;
+    width: 100%;
+    min-height: 180px;
+  }
+  .card-consistent {
+    grid-column: 1/2;
+    grid-row: 7/8;
+    width: 100%;
+    min-height: 180px;
+  }
+  .card-followers {
+    grid-column: 1/2;
+    grid-row: 8/9;
+    width: 100%;
+    min-height: 220px;
+  }
+}
+@media screen and (min-width: 376px) and (max-width: 768px) {
+  body {
+    padding: 15px;
+    height: auto;
+  }
+  .card-layout {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    gap: 10px;
+  }
+  .card-create {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    width: 100%;
+    min-height: 200px;
+  }
+  .card-social {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    width: 100%;
+    min-height: 200px;
+  }
+  .card-schedule {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    width: 100%;
+    min-height: 200px;
+  }
+  .card-write {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    width: 100%;
+    min-height: 200px;
+  }
+  .card-manage {
+    grid-column: 1/2;
+    grid-row: 3/4;
+    width: 100%;
+    min-height: 200px;
+  }
+  .card-maintain {
+    grid-column: 2/3;
+    grid-row: 3/4;
+    width: 100%;
+    min-height: 200px;
+  }
+  .card-consistent {
+    grid-column: 1/2;
+    grid-row: 4/5;
+    width: 100%;
+    min-height: 200px;
+  }
+  .card-followers {
+    grid-column: 2/3;
+    grid-row: 4/5;
+    width: 100%;
+    min-height: 200px;
+  }
 }
